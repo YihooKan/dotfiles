@@ -62,7 +62,7 @@ if not vim.g.vscode then
   -- 3. 规避代码假阳性报错：让拼写检查只在“注释（Comment）”和“字符串（String）”里生效
   -- 这样它就不会去检查你的函数名、变量名，只在你打字、写注释、写配置字符串时帮你看错字
   vim.opt.spelloptions = "camel" -- 兼容驼峰命名法（比如 checkThirdParty 不会被拆开报错）
-end
 
--- 激活主题
-vim.cmd([[colorscheme tokyonight]])
+  -- 激活主题（VSCode 里由 VSCode 自己接管配色，且 theme 插件不加载，故跳过以避免报错）
+  vim.cmd([[colorscheme tokyonight]])
+end
