@@ -1,5 +1,6 @@
 return {
   "echasnovski/mini.surround",
+  cond = true, -- 覆盖全局默认，让此插件在 VSCode（vscode-neovim）里也加载
   -- 推荐在 VeryLazy 事件时加载，这样不会拖慢 Neovim 的启动速度
   event = "VeryLazy",
   -- 直接把你的自定义快捷键参数写进 opts 即可

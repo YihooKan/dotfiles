@@ -21,6 +21,11 @@ require("lazy").setup({
     -- import your plugins
     { import = "plugins" },
   },
+  defaults = {
+    -- 在 VSCode（vscode-neovim）里默认不加载任何插件。
+    -- 需要在 VSCode 中保留的插件，在各自的插件文件里显式设置 cond = true 覆盖此默认值。
+    cond = not vim.g.vscode,
+  },
   -- Configure any other settings here. See the documentation for more details.
   -- colorscheme that will be used when installing plugins.
   install = { colorscheme = { "auto" } },

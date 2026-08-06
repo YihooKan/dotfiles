@@ -1,5 +1,6 @@
 return {
   "folke/flash.nvim",
+  cond = true, -- 覆盖全局默认，让此插件在 VSCode（vscode-neovim）里也加载
   event = "VeryLazy", -- 可选：推荐开启懒加载，提升启动速度
   config = function()
     require("flash").setup({
