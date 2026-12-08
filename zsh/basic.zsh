@@ -13,4 +13,5 @@ plugins=(
   vi-mode 
   extract 
   sudo
+  fzf
 )
